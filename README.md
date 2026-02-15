@@ -1,16 +1,108 @@
-# React + Vite
+# 🚀 Next Move
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple full-stack productivity app that answers one powerful question:
 
-Currently, two official plugins are available:
+> “What should I do next?”
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Instead of overwhelming users with long task lists, this app gives **one clear action** based on:
 
-## React Compiler
+- 🎯 Goal
+- ⏳ Available time
+- ⚡ Energy level
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Concept
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Most people are not lazy — they are stuck.
+
+This app removes decision fatigue by selecting a single meaningful next step.
+
+---
+
+## 🏗 Tech Stack
+
+### Frontend
+- React (Vite)
+- Axios
+- CSS
+
+### Backend
+- Node.js
+- Express
+- CORS
+
+---
+
+## 📂 Project Structure
+next-move/
+│
+├── backend/
+│ ├── server.js
+│ ├── package.json
+│
+└── frontend/
+├── src/
+├── package.json
+
+## ⚙️ How To Run Locally
+
+### 1️⃣ Clone Repository
+
+git clone https://github.com/blackkode/next-move.git
+cd next-move
+
+
+---
+
+### 2️⃣ Start Backend
+
+cd backend
+npm install
+node server.js
+
+
+Backend runs on:
+
+http://localhost:5000
+
+
+---
+
+### 3️⃣ Start Frontend
+
+Open new terminal:
+
+cd frontend
+npm install
+npm run dev
+
+
+Frontend runs on:
+
+http://localhost:5173
+
+
+---
+
+## 🔄 How It Works
+
+1. User enters a goal (e.g., "learn react")
+2. Selects available time
+3. Selects energy level
+4. Frontend sends request to backend
+5. Backend filters tasks
+6. Returns ONE next action
+
+---
+
+## 🧪 Example
+
+Input:
+Goal: learn react
+Time: 15 minutes
+Energy: Low
+
+
+Output:
+Watch Hooks tutorial
